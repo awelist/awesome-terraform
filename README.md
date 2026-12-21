@@ -58,6 +58,7 @@ Terraform is an open-source Infrastructure as Code (IaC) software tool created b
 - [terraform-docs](https://github.com/terraform-docs/terraform-docs) – Generate documentation from Terraform modules.
 - [tfsec](https://github.com/aquasecurity/tfsec) – Static analysis for Terraform security issues.
 - [Pre-commit Terraform Hooks](https://github.com/antonbabenko/pre-commit-terraform) – Pre-commit hooks for formatting, validation, docs, etc.
+- [oxid](https://github.com/ops0-ai/oxid) - Engine that runs Terraform configurations with per-resource state and locks in SQLite or PostgreSQL.
 
 ## Providers
 
