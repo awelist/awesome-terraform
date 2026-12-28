@@ -1,41 +1,99 @@
-doc "Awesome Name" {
+doc "Awesome Terraform" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of awesome Terraform modules, tools, resources, and learning material.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | Terraform is an open-source Infrastructure as Code (IaC) software tool created by HashiCorp. It allows users to define and provision infrastructure using a high-level configuration language.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [Terraform Homepage](https://www.terraform.io/) – Official site by HashiCorp.
+    | - [Terraform Documentation](https://developer.hashicorp.com/terraform/docs) – Complete user documentation.
+    | - [Terraform GitHub](https://github.com/hashicorp/terraform) – Source code repository.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Getting Started" {
+    | - [Learn Terraform (HashiCorp)](https://learn.hashicorp.com/terraform) – Official tutorials from HashiCorp.
+    | - [Introduction to Terraform](https://developer.hashicorp.com/terraform/intro) – Overview and benefits.
+  }
+
+  section "Learning" {
+    | - [Terraform Up & Running (Book)](https://www.terraformupandrunning.com/) – Practical introduction to Terraform.
+    | - [Awesome Terraform Study Guide](https://github.com/antonbabenko/terraform-best-practices) – Best practices and conventions.
+    | - [FreeCodeCamp Terraform Crash Course](https://www.youtube.com/watch?v=SLB_c_ayRMo) – Video tutorial.
+  }
+
+  section "Modules" {
+    | - [Terraform Registry](https://registry.terraform.io/) – Official source for community-contributed modules.
+    | - [Gruntwork Modules](https://github.com/gruntwork-io/terraform-aws-architecture) – Production-ready AWS modules.
+    | - [Cloudposse Modules](https://github.com/cloudposse) – Extensive library of reusable infrastructure modules.
+  }
+
+  section "Tools" {
+    | - [Terragrunt](https://github.com/gruntwork-io/terragrunt) – Thin wrapper for Terraform that manages remote state and enforces DRY.
+    | - [tflint](https://github.com/terraform-linters/tflint) – Linter for Terraform.
+    | - [terraform-docs](https://github.com/terraform-docs/terraform-docs) – Generate documentation from Terraform modules.
+    | - [tfsec](https://github.com/aquasecurity/tfsec) – Static analysis for Terraform security issues.
+    | - [Pre-commit Terraform Hooks](https://github.com/antonbabenko/pre-commit-terraform) – Pre-commit hooks for formatting, validation, docs, etc.
+  }
+
+  section "Providers" {
+    | - [AWS Provider](https://registry.terraform.io/providers/hashicorp/aws/latest) – Manage AWS resources.
+    | - [Google Cloud Provider](https://registry.terraform.io/providers/hashicorp/google/latest) – Manage GCP resources.
+    | - [Azure Provider](https://registry.terraform.io/providers/hashicorp/azurerm/latest) – Manage Azure resources.
+    | - [Kubernetes Provider](https://registry.terraform.io/providers/hashicorp/kubernetes/latest) – Manage Kubernetes resources.
+  }
+
+  section "Security" {
+    | - [tfsec](https://github.com/aquasecurity/tfsec) – Security scanner for Terraform.
+    | - [Checkov](https://github.com/bridgecrewio/checkov) – Static analysis for security and compliance.
+    | - [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) – Use with Terraform to enforce policies.
+    | - [Terrafirma](https://github.com/marketplace/actions/terrafirma) – Security risk assessment via GitHub Action.
+  }
+
+  section "CI/CD Integration" {
+    | - [GitHub Actions for Terraform](https://github.com/hashicorp/setup-terraform) – Official GitHub Action.
+    | - [Atlantis](https://www.runatlantis.io/) – Terraform automation for teams via pull requests.
+    | - [Spacelift](https://spacelift.io/) – CI/CD platform for Terraform workflows.
+  }
+
+  section "State Management" {
+    | - [Remote State with S3 and DynamoDB](https://developer.hashicorp.com/terraform/language/state/remote) – Official guide to remote state backends.
+    | - [Terraform Locking Guide](https://developer.hashicorp.com/terraform/language/state/locking) – Prevent state file conflicts.
+  }
+
+  section "Testing" {
+    | - [Kitchen-Terraform](https://github.com/newcontext-oss/kitchen-terraform) – Test harness using Test Kitchen.
+    | - [Terratest](https://github.com/gruntwork-io/terratest) – Go library for integration testing of infrastructure.
+  }
+
+  section "Templates & Boilerplates" {
+    | - [Terraform AWS Starter](https://github.com/terraform-aws-modules/terraform-aws-vpc) – Common AWS patterns.
+    | - [terraform-boilerplate](https://github.com/segmentio/terraform-boilerplate) – Base layout for Terraform projects.
+  }
+
+  section "Community & Forums" {
+    | - [Terraform GitHub Discussions](https://github.com/hashicorp/terraform/discussions)
+    | - [HashiCorp Discuss Forums](https://discuss.hashicorp.com/c/terraform/)
+    | - [r/Terraform](https://www.reddit.com/r/Terraform/)
+    | - [Terraform Slack](https://slack.hashicorp.com/) – Join the community chat.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops)**
+    | - **[Awesome AWS](https://github.com/brandonhimpfen/awesome-aws)**
+    | - **[Awesome Cloud Native](https://github.com/brandonhimpfen/awesome-cloud-native)**
+    | - **[Awesome Infrastructure as Code](https://github.com/brandonhimpfen/awesome-iac)**
   }
 
   section "Contribute" {
@@ -45,17 +103,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
